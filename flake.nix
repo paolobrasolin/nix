@@ -130,6 +130,10 @@
               # base profile, which donq.tools.remove can't touch, and its
               # catalog skips a tool whose package pkgs.donq lacks.
               (final: prev: {donq = builtins.removeAttrs prev.donq ["meetings"];})
+              # No VS Code: donq's dev-tools installs pkgs.unstable.vscode on
+              # every Mac (its apps/packages.nix) with no switch to leave it
+              # out, so it gets an empty directory in its place.
+              (final: prev: {unstable = prev.unstable // {vscode = final.emptyDirectory;};})
             ];
           })
           home-manager.darwinModules.home-manager

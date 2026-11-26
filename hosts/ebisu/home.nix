@@ -47,7 +47,6 @@
     nodejs
     age
     # unstable.uv
-    # postman
     bfg-repo-cleaner
     git-secret
     uv

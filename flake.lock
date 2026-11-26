@@ -46,11 +46,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1792761521,
-        "narHash": "sha256-2XP2d4sckilWyVxi+Q9LFildbCK8xdspkp8Y8PWWMPM=",
+        "lastModified": 1795170291,
+        "narHash": "sha256-iPjEpCFr4K0+x1wZuj3iw3J5EtKzT9tuCf+tbl9BVxA=",
         "owner": "donq-io",
         "repo": "donq_bw-broker",
-        "rev": "bff5dfd225746950af3c7542c61d08b5c28285e1",
+        "rev": "1ccddeac2c29b6ad028cea383dd027b92e69e430",
         "type": "github"
       },
       "original": {
@@ -120,11 +120,11 @@
         "zammad-cli": "zammad-cli"
       },
       "locked": {
-        "lastModified": 1795024469,
-        "narHash": "sha256-qN9fNDTvms0dGdfioXMZdIj+bloDRhpHnz988r2iCNY=",
+        "lastModified": 1795187331,
+        "narHash": "sha256-E7mry3EPXcMu2iHp6s9JkbUD5fg+gKtcoJVWFZNFqTY=",
         "owner": "donq-io",
         "repo": "donq_nix-workstations",
-        "rev": "1b851d6193bbd684c17332a9e595192fe2702709",
+        "rev": "edcc57046f4149abf1eff92f5ffdff548847e3cc",
         "type": "github"
       },
       "original": {

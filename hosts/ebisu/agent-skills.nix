@@ -8,7 +8,7 @@
   programs.agent-skills = {
     harnesses = []; # no managed folder
     extraTargets = [
-      {path = "~/.claude/skills";} # Claude Desktop (and plain `claude`)
+      # {path = "~/.claude/skills";} # Claude Desktop (and plain `claude`)
       {path = "~/.dq/.claude/skills";} # claude-dq
     ];
   };

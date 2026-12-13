@@ -45,6 +45,7 @@
     # tmate # NOTE: disabled — marked insecure in nixpkgs 26.05 (no release since 2019, CVE-2018-19387)
     unstable.devenv
     nodejs
+    pnpm
     age
     # unstable.uv
     bfg-repo-cleaner
